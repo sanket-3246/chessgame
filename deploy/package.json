@@ -1,0 +1,41 @@
+{
+  "name": "multiplayer-chess-game",
+  "version": "1.0.0",
+  "description": "A complete multiplayer chess game with web frontend",
+  "main": "web/index.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "python -m http.server 8080",
+    "build": "node build.js",
+    "deploy": "npm run build && npm run upload",
+    "serve": "npx serve web -p 8080"
+  },
+  "keywords": [
+    "chess",
+    "multiplayer",
+    "game",
+    "web",
+    "javascript",
+    "html5",
+    "css3"
+  ],
+  "author": "Chess Game Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/chess-game.git"
+  },
+  "homepage": "https://yourusername.github.io/chess-game",
+  "files": [
+    "web/",
+    "server/",
+    "client/",
+    "README.md"
+  ]
+}

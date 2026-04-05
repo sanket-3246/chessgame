@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplayer Chess Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-chess"></i> Multiplayer Chess</h1>
+        </header>
+
+        <!-- Connection Panel -->
+        <div id="connectionPanel" class="panel">
+            <h2>Connect to Server</h2>
+            <div class="form-group">
+                <label for="playerName">Your Name:</label>
+                <input type="text" id="playerName" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label for="serverHost">Server Host:</label>
+                <input type="text" id="serverHost" value="localhost">
+            </div>
+            <div class="form-group">
+                <label for="serverPort">Server Port:</label>
+                <input type="number" id="serverPort" value="5000">
+            </div>
+            <button id="connectBtn" class="btn btn-primary">
+                <i class="fas fa-plug"></i> Connect
+            </button>
+            <div id="connectionStatus" class="status"></div>
+        </div>
+
+        <!-- Game Panel -->
+        <div id="gamePanel" class="panel hidden">
+            <div class="game-container">
+                <!-- Player Info -->
+                <div class="player-info">
+                    <div class="player-card">
+                        <h3 id="player1Name">Player 1</h3>
+                        <div class="player-color" id="player1Color">White</div>
+                        <div class="timer" id="player1Timer">10:00</div>
+                    </div>
+                    <div class="game-status">
+                        <div id="currentTurn" class="turn-indicator">White's Turn</div>
+                        <div id="gameMessage" class="game-message"></div>
+                    </div>
+                    <div class="player-card">
+                        <h3 id="player2Name">Player 2</h3>
+                        <div class="player-color" id="player2Color">Black</div>
+                        <div class="timer" id="player2Timer">10:00</div>
+                    </div>
+                </div>
+
+                <!-- Chess Board -->
+                <div class="board-container">
+                    <div id="chessBoard" class="chess-board"></div>
+                </div>
+
+                <!-- Game Controls -->
+                <div class="game-controls">
+                    <button id="newGameBtn" class="btn btn-secondary">
+                        <i class="fas fa-redo"></i> New Game
+                    </button>
+                    <button id="resignBtn" class="btn btn-danger">
+                        <i class="fas fa-flag"></i> Resign
+                    </button>
+                    <button id="drawBtn" class="btn btn-warning">
+                        <i class="fas fa-handshake"></i> Draw
+                    </button>
+                </div>
+
+                <!-- Side Panel -->
+                <div class="side-panel">
+                    <!-- Move History -->
+                    <div class="move-history">
+                        <h3><i class="fas fa-history"></i> Move History</h3>
+                        <div id="moveList" class="move-list"></div>
+                    </div>
+
+                    <!-- Chat -->
+                    <div class="chat-section">
+                        <h3><i class="fas fa-comments"></i> Chat</h3>
+                        <div id="chatMessages" class="chat-messages"></div>
+                        <div class="chat-input">
+                            <input type="text" id="chatInput" placeholder="Type a message...">
+                            <button id="sendChatBtn" class="btn btn-small">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Overlay -->
+        <div id="loadingOverlay" class="loading-overlay hidden">
+            <div class="spinner"></div>
+            <p>Connecting to server...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="customization.js"></script>
+</body>
+</html>

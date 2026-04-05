@@ -1,0 +1,17 @@
+[build]
+  publish = "web"
+  command = "echo 'No build command needed'"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production]
+  command = "echo 'Production deploy'"
+
+[context.deploy-preview]
+  command = "echo 'Preview deploy'"

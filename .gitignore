@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+deploy/node_modules/
+
+# Build outputs
+deploy/dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
